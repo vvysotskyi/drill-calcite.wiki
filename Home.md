@@ -28,6 +28,6 @@ Drill committers who need write permissions to the repository, should notify its
 # Process of updating Calcite version
 
 - Push required changes to the existing branch, or create new branch. *Though this repository contains Drill specific commits, it is forbidden to add additional specific commits which were not merged to Apache Calcite master if it wasn't discussed in Drill community first.*
-- The last commit must be a commit which updates the version number.
+- The last commit must be a commit which updates the version number. An example command is `mvn versions:set -DgenerateBackupPoms=false -DnewVersion=<NEW_VERSION>`
 - Create and push tag for commit with the version update. Tag name should match the version, for example, `1.18.0-drill-r0`, `1.18.0-drill-r1`, `1.18.0-drill-r2` and so on.
 - Bump-up Drill Calcite version in Drill pom.xml file.
