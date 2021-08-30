@@ -29,5 +29,6 @@ Drill committers who need write permissions to the repository, should notify its
 
 - Push required changes to the existing branch, or create new branch. *Though this repository contains Drill specific commits, it is forbidden to add additional specific commits which were not merged to Apache Calcite master if it wasn't discussed in Drill community first.*
 - The last commit must be a commit that updates the version number. An example command is `mvn versions:set -DgenerateBackupPoms=false -DnewVersion=<NEW_VERSION>`. Commit and push it to the fork.
-- Create and push tag for commit with the version update (`git tag <tag_name> && git push upstream <tag_name>`). Tag name should match the version, for example, `1.18.0-drill-r0`, `1.18.0-drill-r1`, `1.18.0-drill-r2` and so on.
+- Create and push tag for commit with the version update (`git tag <tag_name> && git push upstream <tag_name>`). Tag name should match the version, for example, `1.18.0-drill-r0`, `1.18.0-drill-r1`, `1.18.0-drill-r2` and so on. You are able to create `release` and `tag` from the GitHub via [Releases](https://github.com/vvysotskyi/drill-calcite/releases) and then [Draft a new release](https://github.com/vvysotskyi/drill-calcite/releases/new).
+- Submit a build in the JitPack: https://jitpack.io/#vvysotskyi/drill-calcite
 - Bump-up Drill Calcite version in Drill pom.xml file.
